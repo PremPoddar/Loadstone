@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Release notes · Loadstone</title>
+<meta name="description" content="Every Loadstone release, newest first." />
+<meta name="theme-color" content="#0B0D16" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<style>
+:root{--bg:#0B0D16;--bg-2:#141829;--text:#EDEEF6;--muted:#8A90AD;--accent:#5B6BF0;--accent-2:#3D4BCF;--accent-3:#A9B2FF;--on-accent:#FFFFFF;
+--accent-glow:rgba(91,107,240,0.38);--accent-soft:rgba(91,107,240,0.14);--accent-line:rgba(91,107,240,0.3);--line:rgba(255,255,255,.08);--line-strong:rgba(255,255,255,.22);--card:rgba(255,255,255,.04);--card-solid:#141829;
+--display:"Space Grotesk",system-ui,sans-serif;--body:"IBM Plex Sans",system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,monospace}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{min-height:100%}
+body{font-family:var(--body);background:var(--bg);color:var(--text);line-height:1.6;font-size:17px;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.bg{position:fixed;inset:0;z-index:-2;background:radial-gradient(60% 50% at 50% 0%,var(--accent-glow),transparent 70%),linear-gradient(180deg,var(--bg),var(--bg-2))}
+.grid{position:fixed;inset:0;z-index:-1;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:54px 54px;mask-image:radial-gradient(ellipse 80% 60% at 50% 0%,#000 40%,transparent 100%);-webkit-mask-image:radial-gradient(ellipse 80% 60% at 50% 0%,#000 40%,transparent 100%)}
+nav{display:flex;align-items:center;justify-content:space-between;max-width:1120px;margin:0 auto;padding:18px 24px}
+.brand{display:flex;align-items:center;gap:12px;font-family:var(--display);font-weight:700;font-size:1.08rem;text-decoration:none}
+.brand svg{width:30px;height:30px;border-radius:8px}
+main{max-width:760px;margin:0 auto;padding:48px 24px 80px}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+h1{font-family:var(--display);font-size:clamp(2rem,5vw,3rem);font-weight:700;letter-spacing:-.03em;line-height:1.1;margin:12px 0 0}
+.lede{color:var(--muted);margin-top:18px;font-size:1.05rem}
+.more{color:var(--muted);font-size:.9rem;margin-top:16px}
+.release{margin-top:36px;padding-top:28px;border-top:1px solid var(--line)}
+.release:first-child{margin-top:48px}
+.release-head{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+.release-head h2{margin:0;font-family:var(--display);font-size:1.5rem;font-weight:700;letter-spacing:-.015em}
+.badge{align-self:center;background:var(--accent);color:var(--on-accent);font:700 10px var(--mono);letter-spacing:.06em;text-transform:uppercase;padding:3px 9px;border-radius:999px}
+.date{color:var(--muted);font:500 13px var(--mono)}
+.release ul{margin:14px 0 0;padding-left:1.2em}
+.release li{margin:8px 0;color:var(--text)}
+.release code{font:500 .86em var(--mono);background:var(--card);border:1px solid var(--line);border-radius:6px;padding:1px 6px;word-break:break-word}
+.release p{margin-top:12px}
+.release table{width:100%;border-collapse:collapse;margin-top:12px;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.release th,.release td{padding:12px 16px;text-align:left;border-bottom:1px solid var(--line);font-size:.95rem}
+.release thead th{font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.release tbody tr:last-child td{border-bottom:none}
+footer{margin-top:64px;padding-top:24px;border-top:1px solid var(--line);color:var(--muted);font-size:.88rem}
+footer a{color:var(--muted);text-decoration:none;margin:0 8px}
+footer a:hover{color:var(--text)}
+
+</style>
+</head>
+<body>
+<div class="bg"></div><div class="grid"></div>
+<nav class="nav">
+  <div class="nav-in">
+    <div class="brand-line"><a class="brand" href="../">
+      <svg viewBox="0 0 108 108" aria-hidden="true"><rect width="108" height="108" rx="26" fill="#161A54"/><path d="M54 82V32M36 51l18-19 18 19" stroke="#EDEEF6" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+      Loadstone
+    </a><span class="by-sep">—</span><a class="by" href="https://prempoddar.is-a.dev">Prem Poddar</a></div>
+    <div class="nav-links">
+      <a href="../#how">How it works</a>
+      <a href="../#accuracy">Accuracy</a>
+      <a href="../#open-source">Open source</a>
+      <a href="index.html" aria-current="page">Release notes</a>
+      <a href="../privacy/">Privacy</a>
+    </div>
+  </div>
+</nav>
+<main>
+  <p class="eyebrow">Release notes</p>
+  <h1>Drop a pin, walk back.</h1>
+  <p class="lede">Every Loadstone release, newest first. The same notes are on the <a href="https://github.com/PremPoddar/Loadstone/releases" style="color:var(--accent)">GitHub releases page</a>.</p>
+  <p class="more">Older builds and their attached notes are in the <a href="https://github.com/PremPoddar/Loadstone/releases" style="color:var(--accent)">GitHub releases</a>.</p>
+
+  <section class="release" id="v1-1-1">
+    <div class="release-head">
+      <h2 id="v1-1-1-title">1.1.1</h2>
+      <span class="badge">Latest</span>
+      <span class="date">3 November 2026</span>
+    </div>
+    <h2 id="whats-new-in-111">What's new in 1.1.1</h2>
+<ul>
+<li><strong>Website and contact</strong> links in About.</li>
+</ul>
+<h2 id="in-loadstone">In Loadstone</h2>
+<ul>
+<li>A compass arrow and distance to any pin, with live elevation and a
+radar of the pins around you.</li>
+<li>Retrace your exact path, and get guided with the screen off.</li>
+<li>Photos and voice notes on pins, folders, sunset warnings and a
+home-screen widget.</li>
+<li>Share a pin as seven words or a QR code; back up, restore, and move
+pins to other map apps.</li>
+<li>Themes, accents, fonts, OLED dark and more in Appearance.</li>
+</ul>
+
+  </section>
+
+</main>
+<footer>
+  <a href="index.html" aria-current="page">Release notes</a> ·
+  <a href="../privacy/">Privacy</a> ·
+  <a href="https://github.com/PremPoddar/Loadstone">GitHub</a> ·
+  <a href="https://play.google.com/store/apps/details?id=com.prempoddar.loadstone">Google Play</a> ·
+  <a href="https://prempoddar.github.io/fdroid/repo?fingerprint=B22CDB8846EA991100C5D8DD2CBB893AF2C51B72406210B94B9F8C9B539E8BF6">F-Droid repo</a> ·
+  <a href="https://prempoddar.is-a.dev">Website</a> ·
+  <a href="mailto:prempoddar@yandex.com">Contact me</a>
+</footer>
+</body>
+</html>
